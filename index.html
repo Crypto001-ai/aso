@@ -14,17 +14,20 @@
       content="An imaginary Lagos fashion house. Cloth, chrome, and wax-print colour. A fictional concept, not a real brand."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="./og.png" />
+    <meta property="og:image" content="/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="./og.png" />
+    <meta name="twitter:image" content="/og.png" />
     <meta name="theme-color" content="#0b0a0e" />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <style>html,body{color:#f4efe6;background:#0b0a0e;margin:0}.curtain-top,.curtain-bottom{z-index:100;background:#0b0a0e;height:52vh;position:fixed;left:0;right:0}.curtain-top{top:0}.curtain-bottom{bottom:0}</style>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>
+      html, body { background: #0b0a0e; color: #f4efe6; margin: 0; }
+      .curtain-top, .curtain-bottom { position: fixed; left: 0; right: 0; height: 52vh; background: #0b0a0e; z-index: 100; }
+      .curtain-top { top: 0; }
+      .curtain-bottom { bottom: 0; }
+    </style>
     <script>
       document.documentElement.classList.add("js");
     </script>
-    <script type="module" crossorigin src="./assets/index-CSqK8uuQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CRei8O1L.css">
   </head>
   <body>
     <a class="skip-link" href="#top">Skip to content</a>
@@ -507,7 +510,10 @@
     </footer>
 
     <noscript>
-      <style>.curtain-top,.curtain-bottom,.skip-intro{display:none!important}</style>
+      <style>
+        .curtain-top, .curtain-bottom, .skip-intro { display: none !important; }
+      </style>
     </noscript>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
