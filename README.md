@@ -3,7 +3,7 @@
 <p align="center"><em>Cloth for a city that keeps the lights on.</em></p>
 
 <p align="center">
-  <a href="https://aso.apps.grok.bot"><strong>Live demo</strong></a> ·
+  <a href="https://aso.techabdullahi.tech"><strong>Live demo</strong></a> ·
   <a href="#features">Features</a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="#deployment">Deployment</a>
@@ -17,7 +17,7 @@
 
 It is a single-page site written in plain HTML, CSS and JavaScript. Vite handles development and bundling, GSAP and ScrollTrigger drive the animation, and Lenis provides smooth scrolling.
 
-**Live demo:** https://aso.apps.grok.bot
+**Live demo:** https://aso.techabdullahi.tech
 
 ## Features
 
